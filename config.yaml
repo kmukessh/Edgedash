@@ -1,0 +1,31 @@
+# EdgeDash user configuration
+# Edit every value to match your own profile before running the agent.
+
+target_role: "Data Analyst"
+target_city: "Bengaluru"
+
+# Keywords used when querying job boards
+keywords:
+  - "data analyst"
+  - "SQL"
+  - "Python"
+  - "Power BI"
+  - "Tableau"
+  - "ETL"
+
+# Your current skills (used by GapAnalyzer to surface gaps)
+my_skills:
+  - "Python"
+  - "SQL"
+  - "Excel"
+  - "Tableau"
+  - "pandas"
+  - "data visualisation"
+
+experience_years: 3
+
+# Path to the SQLite database file (relative to repo root)
+db_path: "edgedash.db"
+
+# Minimum fit score (0-100) a listing must have to appear on the dashboard
+min_fit_score: 60
